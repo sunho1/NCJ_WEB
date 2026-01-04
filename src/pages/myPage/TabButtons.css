@@ -1,0 +1,18 @@
+/* TabButtons component styles */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.tab-btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #e6e6e6;
+  background: #fafafa;
+  cursor: pointer;
+}
+.tab-btn.active {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}

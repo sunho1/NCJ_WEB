@@ -1,7 +1,8 @@
 .main {
-  margin-top: 80px; /* Header 높이만큼 여백 추가 */
+  margin-top: 0; /* margin-top 제거 */
+  padding-top: 70px; /* Header 높이만큼 상단 패딩 추가 (1rem*2 + 1.5rem + 여유공간) */
   min-height: calc(100vh - 160px); /* Footer 높이를 고려한 최소 높이 */
-  padding: 2rem 0;
+  padding-bottom: 2rem;
 }
 
 .main-container {
@@ -55,4 +56,43 @@
 .content-item h4 {
   color: #333;
   margin-bottom: 1rem;
+}
+
+/* 클릭 가능한 요소들을 위한 스타일 */
+.clickable {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.hero.clickable:hover {
+  background-color: #e9ecef;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.content.clickable:hover {
+  background-color: #f8f9fa;
+}
+
+.content-item.clickable:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background-color: #f8f9fa;
+}
+
+/* 클릭 시 효과 */
+.clickable:active {
+  transform: translateY(0);
+  transition: transform 0.1s ease;
+}
+
+/* 포커스 스타일 (접근성) */
+.clickable:focus {
+  outline: 2px solid #007bff;
+  outline-offset: 2px;
 } 

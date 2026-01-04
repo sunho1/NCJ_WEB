@@ -1,13 +1,15 @@
 .header {
+  --header-height: 80px;
   background-color: #ffffff;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  padding: 1rem 0;
+  /* 명시적 높이 사용: JS에서 inline height로 덮어쓸 수 있음 */
+  height: var(--header-height);
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 1000;
-  transition: transform 0.3s ease-in-out;
+  transition: transform 0.28s cubic-bezier(.2,.9,.2,1);
 }
 
 .header.visible {
@@ -25,6 +27,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  height: 100%;
 }
 
 .header h1 {
@@ -51,3 +54,9 @@
 .header nav a:hover {
   color: #007bff;
 } 
+
+/* spacer: 최상단에서 콘텐츠를 아래로 미는 요소 */
+.header-spacer {
+  width: 100%;
+  transition: height 0.22s ease;
+}

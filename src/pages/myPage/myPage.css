@@ -1,0 +1,28 @@
+/* myPage shared styles */
+.my-page {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222;
+}
+
+.mypage-header h1 {
+  margin: 0 0 12px 0;
+  font-size: 28px;
+}
+
+.tabs-section {
+  margin-top: 20px;
+}
+
+.tab-content {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.tab-panel h3 {
+  margin-top: 0;
+}

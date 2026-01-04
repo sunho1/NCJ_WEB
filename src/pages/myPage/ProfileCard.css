@@ -1,0 +1,74 @@
+/* ProfileCard component styles */
+.profile-section {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+}
+
+.left-photo {
+  flex: 0 0 200px;
+  display: flex;
+  justify-content: center;
+}
+
+.avatar-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #e6e6e6;
+}
+
+.right-info {
+  flex: 1 1 auto;
+}
+
+.user-name {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+}
+.user-email {
+  margin: 0 0 8px 0;
+  color: #666;
+}
+.user-bio {
+  margin: 0 0 12px 0;
+}
+.action-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.edit-btn, .logout-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.edit-btn {
+  background: #007bff;
+  color: white;
+}
+.logout-btn {
+  background: #fff;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+@media (max-width: 720px) {
+  .profile-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .left-photo, .avatar-img {
+    width: 140px;
+    height: 140px;
+  }
+  .left-photo { flex: 0 0 140px; }
+  .right-info { padding-top: 8px; }
+}
